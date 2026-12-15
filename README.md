@@ -78,6 +78,7 @@ I write and document my learning journey in:
 
 - 📝 [Building an End-to-End Data Pipeline for Stock Price Analysis](https://medium.com/@ikisehestherjoan/building-an-end-to-end-data-pipeline-for-stock-price-analysis-877fb14d948d)
 - 📝 [NO SQL DATABASE FOR DATA ENGINEERING](https://medium.com/@ikisehestherjoan/exploring-nosql-databases-for-data-engineering-workloads-8a60759accb3))
+- 📝 [Setting Up a Local Analytics Engineering Sandbox: dbt Core, PostgreSQL, and Docker on Windows](https://medium.com/@ikisehestherjoan/setting-up-a-local-analytics-engineering-sandbox-dbt-core-postgresql-and-docker-on-windows-6ec5f4eb282d))
 - 📝 [INTRODUCTORY GUIDE TO GIT AND GITHUB](https://medium.com/@ikisehestherjoan/introductory-guide-to-git-and-github-6ed5b6b0e4cf))
 ---
 
